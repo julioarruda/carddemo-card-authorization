@@ -1,0 +1,28 @@
+# Build outputs
+/dist/
+/out-tsc/
+/tmp/
+
+# Dependencies
+/node_modules/
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.launch
+.classpath
+.project
+.settings/
+
+# Misc
+/.angular/cache
+.sass-cache/
+npm-debug.log
+yarn-error.log
+testem.log
+/typings
+
+# OS
+.DS_Store
+Thumbs.db

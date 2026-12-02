@@ -1,0 +1,22 @@
+# Wynxx ADLC: this project's settings, proposed to the platform when the project is configured
+locale = "en"
+
+[[components]]
+name = "api"
+path = "api"
+role = "API de autorização de cartões: recebe pedidos de autorização, mantém as pendentes e expurga as vencidas (back end)"
+stack = "java"
+code_paths = ["api/src/main"]
+test_paths = ["api/src/test"]
+test_command = "mvn -q test"
+archetype = {id = "6acf36d3cefaa1d8b1b750f3", name = "Java Spring Boot", version = 1, digest = "cb7aa079d1091b13ad770acc4d23bc1e3e7ddbfd34e2c8bab70437a65d7904ed"}
+
+[[components]]
+name = "web"
+path = "web"
+role = "Telas de consulta das autorizações pendentes e dos detalhes de cada uma (front end)"
+stack = "node"
+code_paths = ["web/src"]
+test_paths = ["web/src"]
+test_command = "sh -c \"npm install --no-audit --no-fund && npx ng test --watch=false --browsers=ChromeHeadless\""
+archetype = {id = "6acf36c7cefaa1d8b1b750f1", name = "Angular Enterprise App", version = 1, digest = "8f82ae5860fb531485ec2df75841f145912c03e421be96d6ec0b2d18b7a6c4cc"}
