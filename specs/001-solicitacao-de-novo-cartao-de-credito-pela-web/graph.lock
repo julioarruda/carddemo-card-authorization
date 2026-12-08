@@ -1,0 +1,10 @@
+{
+  "hash_profile": "adlc-hash-1",
+  "feature": "001-solicitacao-de-novo-cartao-de-credito-pela-web",
+  "graph_commit": "9074aa0b35dcaf7b5148e35c0d074185fe981496534477f2c1808d35a447e705",
+  "documents": {
+    "request.md": "e37194017c04d3c3a993f257cd78b4b57aa9d6132beade0f7e086926a3115e57",
+    "spec.md": "256c76b6b3d713f12130f6a4e7bb22cad551ce4502399831d21e43eceeb0b159"
+  },
+  "approvals": []
+}
